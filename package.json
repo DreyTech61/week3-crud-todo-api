@@ -1,0 +1,13 @@
+{
+  "name": "week3-crud-todo-api",
+  "version": "1.0.0",
+  "description": "Level Up Your Todo API - CRUD routes, validation, and active filter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
